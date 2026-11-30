@@ -13,7 +13,7 @@ st.write("Введите клинические показатели пацие�
 # --- 2. Загрузка модели ---
 @st.cache_resource # Кэшируем, чтобы модель не загружалась при каждом клике
 def load_model():
-    return joblib.load("reports/model.pkl")
+    return joblib.load("model.pkl")
 
 try:
     model = load_model()
